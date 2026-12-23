@@ -81,7 +81,7 @@ export async function POST(request) {
   }
 
   const transcript = await fetchTranscriptExcerpt(videoId, Number(start) || 0, Number(end) || 0);
-  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 
   const prompt = `You write a short quiz for a student who just watched one lesson segment of a YouTube course.
 

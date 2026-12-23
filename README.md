@@ -82,7 +82,7 @@ git push -u origin main
 2. Add:
    - Name: `GEMINI_API_KEY`
    - Value: the key you copied from Google AI Studio
-3. Optional: `GEMINI_MODEL` = `gemini-2.5-flash` (this is the default if you skip it).
+3. Optional: `GEMINI_MODEL` = `gemini-3.5-flash-lite` (this is the default if you skip it).
 4. Click **Add**, then **Deploy**.
 
 > If you added the key *after* the first deploy, go to **Deployments → ⋯ → Redeploy** so the
